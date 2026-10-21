@@ -144,3 +144,5 @@ In the browser extension. The VS Code panel opens with `Ctrl+Shift+U`.
   Cost per word is flat across that range. Parsing is a small fraction of the total;
   the rest is sanitising, highlighting, building the DOM, and Mermaid.
 - **Output is sanitised.** Markdown may contain raw HTML, so everything is run through DOMPurify before it reaches the DOM. Scripts, event handlers, and `foreignObject` do not survive.
+
+Maintained by [Girish Konda](https://girishkonda.com/).
